@@ -1,0 +1,25 @@
+supplierId,supplierName,category,contactPerson,contactEmail,contactPhone,location,manualQualityScore,contractLeadTimeDays,status,isSyntheticDemo
+SUP-001,Precision Alloys Ltd,Raw Materials,Marcus Vance,mvance@precisionalloys.example,+1-412-555-0101,"Pittsburgh, PA",98,9,Active,true
+SUP-002,Great Lakes Aluminum,Raw Materials,Hannah Brooks,hbrooks@greatlakesal.example,+1-414-555-0118,"Milwaukee, WI",93,12,Active,true
+SUP-003,Keystone Copper & Wire,Raw Materials,David Chen,dchen@keystonecopper.example,+1-814-555-0124,"Erie, PA",91,13,Active,true
+SUP-004,Horizon Metals Corp,Raw Materials,Victor Alvarez,valvarez@horizonmetals.example,+1-219-555-0139,"Gary, IN",81,16,On Probation,true
+SUP-005,Atlas Fasteners & Hardware,Raw Materials,Rachel Kim,rkim@atlasfasteners.example,+1-815-555-0142,"Rockford, IL",95,10,Active,true
+SUP-006,Apex Corrugated Packaging,Packaging,Claire Bennett,cbennett@apexpack.example,+1-614-555-0155,"Columbus, OH",97,7,Active,true
+SUP-007,PolyShield Film & Wrap,Packaging,Trevor Grant,tgrant@polyshield.example,+1-973-555-0163,"Newark, NJ",92,10,Active,true
+SUP-008,MetroBox Packaging Group,Packaging,Sandra Ortiz,sortiz@metrobox.example,+1-410-555-0171,"Baltimore, MD",79,14,On Probation,true
+SUP-009,Buckeye Timber Pallets,Packaging,Nathaniel Cole,ncole@buckeyepallets.example,+1-419-555-0180,"Toledo, OH",90,8,Active,true
+SUP-010,Nordik Precision CNC,Machinery,Erik Lindqvist,elindqvist@nordikcnc.example,+1-313-555-0194,"Detroit, MI",98,14,Active,true
+SUP-011,Boschler Hydraulics Co,Machinery,Katrina Weber,kweber@boschler.example,+1-704-555-0205,"Charlotte, NC",92,15,Active,true
+SUP-012,Summit Heavy Drives,Machinery,Gregory Holt,gholt@summitdrives.example,+1-330-555-0211,"Akron, OH",76,18,On Probation,true
+SUP-013,Rockwell Sensors & Controls,Machinery,Priya Nair,pnair@rockwellsensors.example,+1-414-555-0226,"Milwaukee, WI",95,11,Active,true
+SUP-014,Vanguard MRO Supply,Maintenance,Laura Morales,lmorales@vanguardmro.example,+1-216-555-0234,"Cleveland, OH",96,6,Active,true
+SUP-015,TriState Industrial Lubricants,Maintenance,Owen Murphy,omurphy@tristatelube.example,+1-502-555-0248,"Louisville, KY",93,8,Active,true
+SUP-016,Crestline Bearings & Seals,Maintenance,Brandon Foster,bfoster@crestlinebrg.example,+1-901-555-0259,"Memphis, TN",82,13,Active,true
+SUP-017,SafeGuard PPE & Welding,Maintenance,Angela Price,aprice@safeguardppe.example,+1-713-555-0261,"Houston, TX",91,9,Active,true
+SUP-018,Heartland Dedicated Logistics,Transportation,Jason Gallagher,jgallagher@heartlandlog.example,+1-317-555-0277,"Indianapolis, IN",96,5,Active,true
+SUP-019,MidContinent LTL Carriers,Transportation,Denise Howard,dhoward@midcontinentltl.example,+1-314-555-0283,"St. Louis, MO",89,7,Active,true
+SUP-020,Zenith Express Freight,Transportation,Carlos Mendez,cmendez@zenithexpress.example,+1-973-555-0295,"Elizabeth, NJ",74,10,On Probation,true
+SUP-021,Atlantic Port Drayage,Transportation,Samuel Ross,sross@atlanticdrayage.example,+1-912-555-0302,"Savannah, GA",88,8,Active,true
+SUP-022,Metro Print & Barcode Co,Office Supplies,Megan Foster,mfoster@metroprint.example,+1-612-555-0315,"Minneapolis, MN",95,6,Active,true
+SUP-023,Enterprise Workspace Direct,Office Supplies,Kevin Zhao,kzhao@ewdirect.example,+1-617-555-0328,"Boston, MA",89,7,Active,true
+SUP-024,ErgoWork Workplace Solutions,Office Supplies,Olivia Harper,oharper@ergowork.example,+1-616-555-0339,"Grand Rapids, MI",86,10,Inactive,true

@@ -1,0 +1,175 @@
+requisitionNumber,requisitionDate,approvalDate,department,requestedBy,category,itemDescription,estimatedBudget,status,linkedPoNumber,isSyntheticDemo
+REQ-2025-1001,2025-11-22,2025-11-24,Production Line B,M. Patel,Raw Materials,304 Stainless Steel Sheet (4x8 ft),13016.56,Converted to PO,PO-2025-2001,true
+REQ-2025-1002,2025-11-26,2025-11-30,Assembly & Finishing,L. Ramirez,Raw Materials,6061-T6 Aluminum Plate (10mm),21502.32,Converted to PO,PO-2025-2002,true
+REQ-2025-1003,2025-11-22,2025-11-26,Plant Maintenance,J. Thompson,Raw Materials,Oxygen-Free Copper Busbar Wire,10049.81,Converted to PO,PO-2025-2003,true
+REQ-2025-1004,2025-11-26,2025-12-01,Warehouse & Dispatch,A. Deshmukh,Raw Materials,Grade 8.8 Hex Flange Bolt Kit (1000-pk),9412.31,Converted to PO,PO-2025-2004,true
+REQ-2025-1005,2025-11-25,2025-12-02,Quality Assurance,S. Nakamura,Packaging,Heavy-Duty Corrugated Shipping Cartons,7493.76,Converted to PO,PO-2025-2005,true
+REQ-2025-1006,2025-11-30,2025-12-06,Operations Admin,T. Okafor,Packaging,Industrial Stretch Wrap Film (18 in),4929.29,Converted to PO,PO-2025-2006,true
+REQ-2025-1007,2025-11-28,2025-12-05,Production Line A,R. Kowalski,Packaging,Heat-Treated Hardwood Pallets (48x40),4961.51,Converted to PO,PO-2025-2007,true
+REQ-2025-1008,2025-12-05,2025-12-09,Production Line B,M. Patel,Machinery,High-Torque CNC Spindle Assembly,19416.64,Converted to PO,PO-2025-2008,true
+REQ-2025-1009,2025-12-09,2025-12-10,Assembly & Finishing,L. Ramirez,Machinery,Proportional Hydraulic Press Valve,13649.69,Converted to PO,PO-2025-2009,true
+REQ-2025-1011,2025-12-12,2025-12-13,Warehouse & Dispatch,A. Deshmukh,Maintenance,ISO VG 46 Hydraulic Oil (55 gal Drum),2509.04,Converted to PO,PO-2025-2011,true
+REQ-2025-1012,2025-12-13,2025-12-16,Quality Assurance,S. Nakamura,Maintenance,Deep Groove Precision Bearing Kit,2178.39,Converted to PO,PO-2025-2012,true
+REQ-2025-1013,2025-12-14,2025-12-21,Operations Admin,T. Okafor,Maintenance,Auto-Darkening Welding Helmets & Gloves Set,7003.5,Converted to PO,PO-2025-2013,true
+REQ-2025-1014,2025-12-15,2025-12-19,Production Line A,R. Kowalski,Transportation,Midwest Regional LTL Pallet Freight,3777.92,Converted to PO,PO-2025-2014,true
+REQ-2025-1015,2025-12-10,2025-12-17,Production Line B,M. Patel,Transportation,40ft Container Port Drayage Service,1943,Converted to PO,PO-2025-2015,true
+REQ-2025-1016,2025-12-13,2025-12-20,Assembly & Finishing,L. Ramirez,Office Supplies,Thermal Shipping Labels (Case of 10k),2280.35,Converted to PO,PO-2025-2016,true
+REQ-2025-1017,2025-12-19,2025-12-23,Plant Maintenance,J. Thompson,Office Supplies,Plant Supervisor Ergonomic Task Chairs,2070.31,Converted to PO,PO-2025-2017,true
+REQ-2025-1018,2025-12-21,2025-12-25,Warehouse & Dispatch,A. Deshmukh,Raw Materials,304 Stainless Steel Sheet (4x8 ft),15844.66,Converted to PO,PO-2025-2018,true
+REQ-2026-1019,2025-12-26,2025-12-31,Quality Assurance,S. Nakamura,Raw Materials,6061-T6 Aluminum Plate (10mm),23958.4,Converted to PO,PO-2026-2019,true
+REQ-2026-1020,2026-01-01,2026-01-02,Operations Admin,T. Okafor,Raw Materials,Oxygen-Free Copper Busbar Wire,13292.62,Converted to PO,PO-2026-2020,true
+REQ-2026-1021,2025-12-31,2026-01-05,Production Line A,R. Kowalski,Raw Materials,Grade 8.8 Hex Flange Bolt Kit (1000-pk),5966.73,Converted to PO,PO-2026-2021,true
+REQ-2026-1022,2025-12-31,2026-01-07,Production Line B,M. Patel,Packaging,Heavy-Duty Corrugated Shipping Cartons,7624.16,Converted to PO,PO-2026-2022,true
+REQ-2026-1023,2026-01-01,2026-01-06,Assembly & Finishing,L. Ramirez,Packaging,Industrial Stretch Wrap Film (18 in),2361.89,Converted to PO,PO-2026-2023,true
+REQ-2026-1024,2026-01-11,2026-01-12,Plant Maintenance,J. Thompson,Packaging,Heat-Treated Hardwood Pallets (48x40),7740.89,Converted to PO,PO-2026-2024,true
+REQ-2026-1025,2026-01-09,2026-01-11,Warehouse & Dispatch,A. Deshmukh,Machinery,High-Torque CNC Spindle Assembly,4988.67,Converted to PO,PO-2026-2025,true
+REQ-2026-1026,2026-01-12,2026-01-14,Quality Assurance,S. Nakamura,Machinery,Proportional Hydraulic Press Valve,12180.58,Converted to PO,PO-2026-2026,true
+REQ-2026-1028,2026-01-10,2026-01-16,Production Line A,R. Kowalski,Maintenance,ISO VG 46 Hydraulic Oil (55 gal Drum),5642.77,Converted to PO,PO-2026-2028,true
+REQ-2026-1029,2026-01-17,2026-01-21,Production Line B,M. Patel,Maintenance,Deep Groove Precision Bearing Kit,6072.89,Converted to PO,PO-2026-2029,true
+REQ-2026-1030,2026-01-14,2026-01-19,Assembly & Finishing,L. Ramirez,Maintenance,Auto-Darkening Welding Helmets & Gloves Set,5574.24,Converted to PO,PO-2026-2030,true
+REQ-2026-1032,2026-01-24,2026-01-26,Warehouse & Dispatch,A. Deshmukh,Transportation,40ft Container Port Drayage Service,6383.48,Converted to PO,PO-2026-2032,true
+REQ-2026-1033,2026-01-23,2026-01-27,Quality Assurance,S. Nakamura,Office Supplies,Thermal Shipping Labels (Case of 10k),2807.6,Converted to PO,PO-2026-2033,true
+REQ-2026-1034,2026-01-22,2026-01-29,Operations Admin,T. Okafor,Office Supplies,Plant Supervisor Ergonomic Task Chairs,2299.67,Converted to PO,PO-2026-2034,true
+REQ-2026-1035,2026-01-23,2026-01-27,Production Line A,R. Kowalski,Raw Materials,304 Stainless Steel Sheet (4x8 ft),15511.77,Converted to PO,PO-2026-2035,true
+REQ-2026-1036,2026-01-31,2026-02-04,Production Line B,M. Patel,Raw Materials,6061-T6 Aluminum Plate (10mm),9937.73,Converted to PO,PO-2026-2036,true
+REQ-2026-1037,2026-01-29,2026-02-04,Assembly & Finishing,L. Ramirez,Raw Materials,Oxygen-Free Copper Busbar Wire,11921.74,Converted to PO,PO-2026-2037,true
+REQ-2026-1038,2026-01-30,2026-02-06,Plant Maintenance,J. Thompson,Raw Materials,Grade 8.8 Hex Flange Bolt Kit (1000-pk),9706.41,Converted to PO,PO-2026-2038,true
+REQ-2026-1039,2026-02-05,2026-02-10,Warehouse & Dispatch,A. Deshmukh,Packaging,Heavy-Duty Corrugated Shipping Cartons,8607.34,Converted to PO,PO-2026-2039,true
+REQ-2026-1041,2026-02-03,2026-02-06,Operations Admin,T. Okafor,Packaging,Heat-Treated Hardwood Pallets (48x40),5771.8,Converted to PO,PO-2026-2041,true
+REQ-2026-1042,2026-02-10,2026-02-13,Production Line A,R. Kowalski,Machinery,High-Torque CNC Spindle Assembly,11143.73,Converted to PO,PO-2026-2042,true
+REQ-2026-1043,2026-02-05,2026-02-10,Production Line B,M. Patel,Machinery,Proportional Hydraulic Press Valve,5298.93,Converted to PO,PO-2026-2043,true
+REQ-2026-1044,2026-02-14,2026-02-15,Assembly & Finishing,L. Ramirez,Machinery,Optical Line Proximity Sensor Array,7914.75,Converted to PO,PO-2026-2044,true
+REQ-2026-1045,2026-02-15,2026-02-18,Plant Maintenance,J. Thompson,Maintenance,ISO VG 46 Hydraulic Oil (55 gal Drum),6342.84,Converted to PO,PO-2026-2045,true
+REQ-2026-1046,2026-02-18,2026-02-19,Warehouse & Dispatch,A. Deshmukh,Maintenance,Deep Groove Precision Bearing Kit,3201.58,Converted to PO,PO-2026-2046,true
+REQ-2026-1047,2026-02-12,2026-02-19,Quality Assurance,S. Nakamura,Maintenance,Auto-Darkening Welding Helmets & Gloves Set,6443.07,Converted to PO,PO-2026-2047,true
+REQ-2026-1049,2026-02-15,2026-02-22,Production Line A,R. Kowalski,Transportation,40ft Container Port Drayage Service,1996.11,Converted to PO,PO-2026-2049,true
+REQ-2026-1050,2026-02-25,2026-02-27,Production Line B,M. Patel,Office Supplies,Thermal Shipping Labels (Case of 10k),2887.29,Converted to PO,PO-2026-2050,true
+REQ-2026-1051,2026-02-26,2026-03-04,Assembly & Finishing,L. Ramirez,Office Supplies,Plant Supervisor Ergonomic Task Chairs,2692.28,Converted to PO,PO-2026-2051,true
+REQ-2026-1052,2026-02-27,2026-03-02,Plant Maintenance,J. Thompson,Raw Materials,304 Stainless Steel Sheet (4x8 ft),13009.52,Converted to PO,PO-2026-2052,true
+REQ-2026-1053,2026-02-28,2026-03-04,Warehouse & Dispatch,A. Deshmukh,Raw Materials,6061-T6 Aluminum Plate (10mm),11574.74,Converted to PO,PO-2026-2053,true
+REQ-2026-1054,2026-03-10,2026-03-11,Quality Assurance,S. Nakamura,Raw Materials,Oxygen-Free Copper Busbar Wire,13786.1,Converted to PO,PO-2026-2054,true
+REQ-2026-1055,2026-03-08,2026-03-11,Operations Admin,T. Okafor,Raw Materials,Grade 8.8 Hex Flange Bolt Kit (1000-pk),6621.22,Converted to PO,PO-2026-2055,true
+REQ-2026-1057,2026-03-10,2026-03-12,Production Line B,M. Patel,Packaging,Industrial Stretch Wrap Film (18 in),4403.2,Converted to PO,PO-2026-2057,true
+REQ-2026-1059,2026-03-11,2026-03-15,Plant Maintenance,J. Thompson,Machinery,High-Torque CNC Spindle Assembly,15150.27,Converted to PO,PO-2026-2059,true
+REQ-2026-1060,2026-03-13,2026-03-16,Warehouse & Dispatch,A. Deshmukh,Machinery,Proportional Hydraulic Press Valve,6900.6,Converted to PO,PO-2026-2060,true
+REQ-2026-1061,2026-03-18,2026-03-21,Quality Assurance,S. Nakamura,Machinery,Optical Line Proximity Sensor Array,5716.62,Converted to PO,PO-2026-2061,true
+REQ-2026-1062,2026-03-17,2026-03-22,Operations Admin,T. Okafor,Maintenance,ISO VG 46 Hydraulic Oil (55 gal Drum),2381.61,Converted to PO,PO-2026-2062,true
+REQ-2026-1063,2026-03-25,2026-03-28,Production Line A,R. Kowalski,Maintenance,Deep Groove Precision Bearing Kit,6111,Converted to PO,PO-2026-2063,true
+REQ-2026-1064,2026-03-26,2026-03-29,Production Line B,M. Patel,Maintenance,Auto-Darkening Welding Helmets & Gloves Set,4763.98,Converted to PO,PO-2026-2064,true
+REQ-2026-1065,2026-03-30,2026-04-02,Assembly & Finishing,L. Ramirez,Transportation,Midwest Regional LTL Pallet Freight,4295.4,Converted to PO,PO-2026-2065,true
+REQ-2026-1066,2026-03-24,2026-03-30,Plant Maintenance,J. Thompson,Transportation,40ft Container Port Drayage Service,4937,Converted to PO,PO-2026-2066,true
+REQ-2026-1067,2026-03-30,2026-04-06,Warehouse & Dispatch,A. Deshmukh,Office Supplies,Thermal Shipping Labels (Case of 10k),3272.22,Converted to PO,PO-2026-2067,true
+REQ-2026-1068,2026-04-02,2026-04-03,Quality Assurance,S. Nakamura,Office Supplies,Plant Supervisor Ergonomic Task Chairs,3369.14,Converted to PO,PO-2026-2068,true
+REQ-2026-1069,2026-03-31,2026-04-05,Operations Admin,T. Okafor,Raw Materials,304 Stainless Steel Sheet (4x8 ft),10134.43,Converted to PO,PO-2026-2069,true
+REQ-2026-1070,2026-04-01,2026-04-06,Production Line A,R. Kowalski,Raw Materials,6061-T6 Aluminum Plate (10mm),22731.79,Converted to PO,PO-2026-2070,true
+REQ-2026-1071,2026-04-10,2026-04-11,Production Line B,M. Patel,Raw Materials,Oxygen-Free Copper Busbar Wire,18055.13,Converted to PO,PO-2026-2071,true
+REQ-2026-1072,2026-04-06,2026-04-11,Assembly & Finishing,L. Ramirez,Raw Materials,Grade 8.8 Hex Flange Bolt Kit (1000-pk),3967.36,Converted to PO,PO-2026-2072,true
+REQ-2026-1073,2026-04-05,2026-04-10,Plant Maintenance,J. Thompson,Packaging,Heavy-Duty Corrugated Shipping Cartons,3331.25,Converted to PO,PO-2026-2073,true
+REQ-2026-1074,2026-04-09,2026-04-14,Warehouse & Dispatch,A. Deshmukh,Packaging,Industrial Stretch Wrap Film (18 in),2871.44,Converted to PO,PO-2026-2074,true
+REQ-2026-1075,2026-04-10,2026-04-15,Quality Assurance,S. Nakamura,Packaging,Heat-Treated Hardwood Pallets (48x40),5901,Converted to PO,PO-2026-2075,true
+REQ-2026-1077,2026-04-16,2026-04-20,Production Line A,R. Kowalski,Machinery,Proportional Hydraulic Press Valve,13470.56,Converted to PO,PO-2026-2077,true
+REQ-2026-1078,2026-04-20,2026-04-27,Production Line B,M. Patel,Machinery,Optical Line Proximity Sensor Array,5463.11,Converted to PO,PO-2026-2078,true
+REQ-2026-1079,2026-04-24,2026-04-28,Assembly & Finishing,L. Ramirez,Maintenance,ISO VG 46 Hydraulic Oil (55 gal Drum),1658.08,Converted to PO,PO-2026-2079,true
+REQ-2026-1081,2026-04-29,2026-05-02,Warehouse & Dispatch,A. Deshmukh,Maintenance,Auto-Darkening Welding Helmets & Gloves Set,1908.87,Converted to PO,PO-2026-2081,true
+REQ-2026-1082,2026-04-27,2026-05-04,Quality Assurance,S. Nakamura,Transportation,Midwest Regional LTL Pallet Freight,4025.7,Converted to PO,PO-2026-2082,true
+REQ-2026-1083,2026-05-01,2026-05-04,Operations Admin,T. Okafor,Transportation,40ft Container Port Drayage Service,8130.78,Converted to PO,PO-2026-2083,true
+REQ-2026-1085,2026-05-03,2026-05-10,Production Line B,M. Patel,Office Supplies,Plant Supervisor Ergonomic Task Chairs,2121.36,Converted to PO,PO-2026-2085,true
+REQ-2026-1086,2026-05-03,2026-05-09,Assembly & Finishing,L. Ramirez,Raw Materials,304 Stainless Steel Sheet (4x8 ft),13562.64,Converted to PO,PO-2026-2086,true
+REQ-2026-1087,2026-05-08,2026-05-09,Plant Maintenance,J. Thompson,Raw Materials,6061-T6 Aluminum Plate (10mm),8984.4,Converted to PO,PO-2026-2087,true
+REQ-2026-1088,2026-05-13,2026-05-17,Warehouse & Dispatch,A. Deshmukh,Raw Materials,Oxygen-Free Copper Busbar Wire,18656.19,Converted to PO,PO-2026-2088,true
+REQ-2026-1089,2026-05-14,2026-05-16,Quality Assurance,S. Nakamura,Raw Materials,Grade 8.8 Hex Flange Bolt Kit (1000-pk),3847.28,Converted to PO,PO-2026-2089,true
+REQ-2026-1090,2026-05-12,2026-05-19,Operations Admin,T. Okafor,Packaging,Heavy-Duty Corrugated Shipping Cartons,3857.28,Converted to PO,PO-2026-2090,true
+REQ-2026-1091,2026-05-15,2026-05-20,Production Line A,R. Kowalski,Packaging,Industrial Stretch Wrap Film (18 in),5952.33,Converted to PO,PO-2026-2091,true
+REQ-2026-1092,2026-05-18,2026-05-25,Production Line B,M. Patel,Packaging,Heat-Treated Hardwood Pallets (48x40),7315.5,Converted to PO,PO-2026-2092,true
+REQ-2026-1093,2026-05-16,2026-05-22,Assembly & Finishing,L. Ramirez,Machinery,High-Torque CNC Spindle Assembly,20374.45,Converted to PO,PO-2026-2093,true
+REQ-2026-1094,2026-05-26,2026-05-27,Plant Maintenance,J. Thompson,Machinery,Proportional Hydraulic Press Valve,4342.78,Converted to PO,PO-2026-2094,true
+REQ-2026-1095,2026-05-21,2026-05-24,Warehouse & Dispatch,A. Deshmukh,Machinery,Optical Line Proximity Sensor Array,3568.37,Converted to PO,PO-2026-2095,true
+REQ-2026-1096,2026-05-21,2026-05-28,Quality Assurance,S. Nakamura,Maintenance,ISO VG 46 Hydraulic Oil (55 gal Drum),1686.3,Converted to PO,PO-2026-2096,true
+REQ-2026-1097,2026-05-28,2026-05-29,Operations Admin,T. Okafor,Maintenance,Deep Groove Precision Bearing Kit,2559.44,Converted to PO,PO-2026-2097,true
+REQ-2026-1098,2026-05-30,2026-06-05,Production Line A,R. Kowalski,Maintenance,Auto-Darkening Welding Helmets & Gloves Set,2598.91,Converted to PO,PO-2026-2098,true
+REQ-2026-1099,2026-06-01,2026-06-06,Production Line B,M. Patel,Transportation,Midwest Regional LTL Pallet Freight,4313.83,Converted to PO,PO-2026-2099,true
+REQ-2026-1100,2026-06-05,2026-06-06,Assembly & Finishing,L. Ramirez,Transportation,40ft Container Port Drayage Service,4332.89,Converted to PO,PO-2026-2100,true
+REQ-2026-1101,2026-06-05,2026-06-06,Plant Maintenance,J. Thompson,Office Supplies,Thermal Shipping Labels (Case of 10k),1596.33,Converted to PO,PO-2026-2101,true
+REQ-2026-1102,2026-06-02,2026-06-08,Warehouse & Dispatch,A. Deshmukh,Office Supplies,Plant Supervisor Ergonomic Task Chairs,3387.93,Converted to PO,PO-2026-2102,true
+REQ-2026-1103,2026-06-07,2026-06-11,Quality Assurance,S. Nakamura,Raw Materials,304 Stainless Steel Sheet (4x8 ft),10379.91,Converted to PO,PO-2026-2103,true
+REQ-2026-1104,2026-06-14,2026-06-16,Operations Admin,T. Okafor,Raw Materials,6061-T6 Aluminum Plate (10mm),15862.04,Converted to PO,PO-2026-2104,true
+REQ-2026-1105,2026-06-10,2026-06-16,Production Line A,R. Kowalski,Raw Materials,Oxygen-Free Copper Busbar Wire,16134.05,Converted to PO,PO-2026-2105,true
+REQ-2026-1106,2026-06-12,2026-06-16,Production Line B,M. Patel,Raw Materials,Grade 8.8 Hex Flange Bolt Kit (1000-pk),5487.53,Converted to PO,PO-2026-2106,true
+REQ-2026-1107,2026-06-20,2026-06-22,Assembly & Finishing,L. Ramirez,Packaging,Heavy-Duty Corrugated Shipping Cartons,7953.03,Converted to PO,PO-2026-2107,true
+REQ-2026-1108,2026-06-22,2026-06-23,Plant Maintenance,J. Thompson,Packaging,Industrial Stretch Wrap Film (18 in),5726.61,Converted to PO,PO-2026-2108,true
+REQ-2026-1109,2026-06-21,2026-06-26,Warehouse & Dispatch,A. Deshmukh,Packaging,Heat-Treated Hardwood Pallets (48x40),5992.75,Converted to PO,PO-2026-2109,true
+REQ-2026-1110,2026-06-25,2026-06-30,Quality Assurance,S. Nakamura,Machinery,High-Torque CNC Spindle Assembly,4976,Converted to PO,PO-2026-2110,true
+REQ-2026-1112,2026-06-21,2026-06-28,Production Line A,R. Kowalski,Machinery,Optical Line Proximity Sensor Array,4120.64,Converted to PO,PO-2026-2112,true
+REQ-2026-1113,2026-06-30,2026-07-02,Production Line B,M. Patel,Maintenance,ISO VG 46 Hydraulic Oil (55 gal Drum),2530.65,Converted to PO,PO-2026-2113,true
+REQ-2026-1114,2026-06-30,2026-07-07,Assembly & Finishing,L. Ramirez,Maintenance,Deep Groove Precision Bearing Kit,6187.23,Converted to PO,PO-2026-2114,true
+REQ-2026-1115,2026-07-04,2026-07-10,Plant Maintenance,J. Thompson,Maintenance,Auto-Darkening Welding Helmets & Gloves Set,7667.26,Converted to PO,PO-2026-2115,true
+REQ-2026-1116,2026-07-03,2026-07-05,Warehouse & Dispatch,A. Deshmukh,Transportation,Midwest Regional LTL Pallet Freight,5719.52,Converted to PO,PO-2026-2116,true
+REQ-2026-1117,2026-07-06,2026-07-13,Quality Assurance,S. Nakamura,Transportation,40ft Container Port Drayage Service,4767.16,Converted to PO,PO-2026-2117,true
+REQ-2026-1118,2026-07-10,2026-07-11,Operations Admin,T. Okafor,Office Supplies,Thermal Shipping Labels (Case of 10k),2737.76,Converted to PO,PO-2026-2118,true
+REQ-2026-1120,2026-07-09,2026-07-12,Production Line B,M. Patel,Raw Materials,304 Stainless Steel Sheet (4x8 ft),6144.53,Converted to PO,PO-2026-2120,true
+REQ-2026-1121,2026-07-10,2026-07-14,Assembly & Finishing,L. Ramirez,Raw Materials,6061-T6 Aluminum Plate (10mm),16865.54,Converted to PO,PO-2026-2121,true
+REQ-2026-1122,2026-07-13,2026-07-18,Plant Maintenance,J. Thompson,Raw Materials,Oxygen-Free Copper Busbar Wire,16411.67,Converted to PO,PO-2026-2122,true
+REQ-2026-1124,2026-07-19,2026-07-22,Quality Assurance,S. Nakamura,Packaging,Heavy-Duty Corrugated Shipping Cartons,4283.21,Converted to PO,PO-2026-2124,true
+REQ-2026-1125,2026-07-21,2026-07-27,Operations Admin,T. Okafor,Packaging,Industrial Stretch Wrap Film (18 in),4539.02,Converted to PO,PO-2026-2125,true
+REQ-2026-1126,2026-07-22,2026-07-23,Production Line A,R. Kowalski,Packaging,Heat-Treated Hardwood Pallets (48x40),7244.45,Converted to PO,PO-2026-2126,true
+REQ-2026-1127,2026-07-25,2026-07-30,Production Line B,M. Patel,Machinery,High-Torque CNC Spindle Assembly,16028.27,Converted to PO,PO-2026-2127,true
+REQ-2026-1128,2026-07-26,2026-07-31,Assembly & Finishing,L. Ramirez,Machinery,Proportional Hydraulic Press Valve,12005,Converted to PO,PO-2026-2128,true
+REQ-2026-1129,2026-07-27,2026-07-31,Plant Maintenance,J. Thompson,Machinery,Optical Line Proximity Sensor Array,3660.56,Converted to PO,PO-2026-2129,true
+REQ-2026-1130,2026-08-02,2026-08-03,Warehouse & Dispatch,A. Deshmukh,Maintenance,ISO VG 46 Hydraulic Oil (55 gal Drum),3883.4,Converted to PO,PO-2026-2130,true
+REQ-2026-1131,2026-08-02,2026-08-07,Quality Assurance,S. Nakamura,Maintenance,Deep Groove Precision Bearing Kit,2117.9,Converted to PO,PO-2026-2131,true
+REQ-2026-1132,2026-08-03,2026-08-07,Operations Admin,T. Okafor,Maintenance,Auto-Darkening Welding Helmets & Gloves Set,3407.25,Converted to PO,PO-2026-2132,true
+REQ-2026-1133,2026-08-05,2026-08-10,Production Line A,R. Kowalski,Transportation,Midwest Regional LTL Pallet Freight,3341.53,Converted to PO,PO-2026-2133,true
+REQ-2026-1134,2026-08-09,2026-08-15,Production Line B,M. Patel,Transportation,40ft Container Port Drayage Service,3827.75,Converted to PO,PO-2026-2134,true
+REQ-2026-1135,2026-08-09,2026-08-15,Assembly & Finishing,L. Ramirez,Office Supplies,Thermal Shipping Labels (Case of 10k),3539.81,Converted to PO,PO-2026-2135,true
+REQ-2026-1136,2026-08-14,2026-08-15,Plant Maintenance,J. Thompson,Office Supplies,Plant Supervisor Ergonomic Task Chairs,3038.27,Converted to PO,PO-2026-2136,true
+REQ-2026-1137,2026-08-18,2026-08-20,Warehouse & Dispatch,A. Deshmukh,Raw Materials,304 Stainless Steel Sheet (4x8 ft),17774.69,Converted to PO,PO-2026-2137,true
+REQ-2026-1138,2026-08-14,2026-08-21,Quality Assurance,S. Nakamura,Raw Materials,6061-T6 Aluminum Plate (10mm),13650.98,Converted to PO,PO-2026-2138,true
+REQ-2026-1140,2026-08-20,2026-08-21,Production Line A,R. Kowalski,Raw Materials,Grade 8.8 Hex Flange Bolt Kit (1000-pk),2987.04,Converted to PO,PO-2026-2140,true
+REQ-2026-1141,2026-08-27,2026-08-28,Production Line B,M. Patel,Packaging,Heavy-Duty Corrugated Shipping Cartons,5069.9,Converted to PO,PO-2026-2141,true
+REQ-2026-1142,2026-08-23,2026-08-27,Assembly & Finishing,L. Ramirez,Packaging,Industrial Stretch Wrap Film (18 in),4388.21,Converted to PO,PO-2026-2142,true
+REQ-2026-1143,2026-08-22,2026-08-27,Plant Maintenance,J. Thompson,Packaging,Heat-Treated Hardwood Pallets (48x40),7284.95,Converted to PO,PO-2026-2143,true
+REQ-2026-1146,2026-09-02,2026-09-09,Operations Admin,T. Okafor,Machinery,Optical Line Proximity Sensor Array,8076.22,Converted to PO,PO-2026-2146,true
+REQ-2026-1147,2026-09-01,2026-09-06,Production Line A,R. Kowalski,Maintenance,ISO VG 46 Hydraulic Oil (55 gal Drum),3712.13,Converted to PO,PO-2026-2147,true
+REQ-2026-1148,2026-09-07,2026-09-09,Production Line B,M. Patel,Maintenance,Deep Groove Precision Bearing Kit,5649.59,Converted to PO,PO-2026-2148,true
+REQ-2026-1149,2026-09-04,2026-09-08,Assembly & Finishing,L. Ramirez,Maintenance,Auto-Darkening Welding Helmets & Gloves Set,5391.58,Converted to PO,PO-2026-2149,true
+REQ-2026-1150,2026-09-07,2026-09-08,Plant Maintenance,J. Thompson,Transportation,Midwest Regional LTL Pallet Freight,2825.27,Converted to PO,PO-2026-2150,true
+REQ-2026-1151,2026-09-10,2026-09-17,Warehouse & Dispatch,A. Deshmukh,Transportation,40ft Container Port Drayage Service,1980.95,Converted to PO,PO-2026-2151,true
+REQ-2026-1152,2026-09-11,2026-09-14,Quality Assurance,S. Nakamura,Office Supplies,Thermal Shipping Labels (Case of 10k),2234.84,Converted to PO,PO-2026-2152,true
+REQ-2026-1153,2026-09-10,2026-09-14,Operations Admin,T. Okafor,Office Supplies,Plant Supervisor Ergonomic Task Chairs,2707.43,Converted to PO,PO-2026-2153,true
+REQ-2026-1154,2026-09-15,2026-09-19,Production Line A,R. Kowalski,Raw Materials,304 Stainless Steel Sheet (4x8 ft),18846.14,Converted to PO,PO-2026-2154,true
+REQ-2026-1155,2026-09-19,2026-09-21,Production Line B,M. Patel,Raw Materials,6061-T6 Aluminum Plate (10mm),10596.43,Converted to PO,PO-2026-2155,true
+REQ-2026-1156,2026-09-20,2026-09-24,Assembly & Finishing,L. Ramirez,Raw Materials,Oxygen-Free Copper Busbar Wire,6041.91,Converted to PO,PO-2026-2156,true
+REQ-2026-1157,2026-09-23,2026-09-24,Plant Maintenance,J. Thompson,Raw Materials,Grade 8.8 Hex Flange Bolt Kit (1000-pk),8640.32,Converted to PO,PO-2026-2157,true
+REQ-2026-1158,2026-09-23,2026-09-25,Warehouse & Dispatch,A. Deshmukh,Packaging,Heavy-Duty Corrugated Shipping Cartons,2749.7,Converted to PO,PO-2026-2158,true
+REQ-2026-1159,2026-09-21,2026-09-26,Quality Assurance,S. Nakamura,Packaging,Industrial Stretch Wrap Film (18 in),2885.57,Converted to PO,PO-2026-2159,true
+REQ-2026-1160,2026-09-28,2026-09-29,Operations Admin,T. Okafor,Packaging,Heat-Treated Hardwood Pallets (48x40),3302.21,Converted to PO,PO-2026-2160,true
+REQ-2026-1161,2026-10-02,2026-10-04,Production Line A,R. Kowalski,Machinery,High-Torque CNC Spindle Assembly,10264.28,Converted to PO,PO-2026-2161,true
+REQ-2026-1162,2026-10-04,2026-10-05,Production Line B,M. Patel,Machinery,Proportional Hydraulic Press Valve,10989.05,Converted to PO,PO-2026-2162,true
+REQ-2026-1163,2026-10-08,2026-10-09,Assembly & Finishing,L. Ramirez,Machinery,Optical Line Proximity Sensor Array,8072.53,Converted to PO,PO-2026-2163,true
+REQ-2026-1164,2026-10-09,2026-10-11,Plant Maintenance,J. Thompson,Maintenance,ISO VG 46 Hydraulic Oil (55 gal Drum),5234.42,Converted to PO,PO-2026-2164,true
+REQ-2026-1166,2026-10-09,2026-10-14,Quality Assurance,S. Nakamura,Maintenance,Auto-Darkening Welding Helmets & Gloves Set,2677.82,Converted to PO,PO-2026-2166,true
+REQ-2026-1167,2026-10-14,2026-10-17,Operations Admin,T. Okafor,Transportation,Midwest Regional LTL Pallet Freight,2938.26,Converted to PO,PO-2026-2167,true
+REQ-2026-1168,2026-10-12,2026-10-16,Production Line A,R. Kowalski,Transportation,40ft Container Port Drayage Service,6656.71,Approved,PO-2026-2168,true
+REQ-2026-1169,2026-10-16,2026-10-20,Production Line B,M. Patel,Office Supplies,Thermal Shipping Labels (Case of 10k),2443.35,Converted to PO,PO-2026-2169,true
+REQ-2026-1171,2026-10-17,2026-10-20,Plant Maintenance,J. Thompson,Raw Materials,304 Stainless Steel Sheet (4x8 ft),8843.63,Converted to PO,PO-2026-2171,true
+REQ-2026-1172,2026-10-22,2026-10-27,Warehouse & Dispatch,A. Deshmukh,Raw Materials,6061-T6 Aluminum Plate (10mm),17954.24,Converted to PO,PO-2026-2172,true
+REQ-2026-1173,2026-10-25,2026-10-29,Quality Assurance,S. Nakamura,Raw Materials,Oxygen-Free Copper Busbar Wire,16560.88,Converted to PO,PO-2026-2173,true
+REQ-2026-1174,2026-10-22,2026-10-28,Operations Admin,T. Okafor,Raw Materials,Grade 8.8 Hex Flange Bolt Kit (1000-pk),6872.57,Approved,PO-2026-2174,true
+REQ-2026-1175,2026-10-27,2026-11-02,Production Line A,R. Kowalski,Packaging,Heavy-Duty Corrugated Shipping Cartons,5598.03,Converted to PO,PO-2026-2175,true
+REQ-2026-1176,2026-10-31,2026-11-02,Production Line B,M. Patel,Packaging,Industrial Stretch Wrap Film (18 in),3802.18,Converted to PO,PO-2026-2176,true
+REQ-2026-1177,2026-10-28,2026-11-03,Assembly & Finishing,L. Ramirez,Packaging,Heat-Treated Hardwood Pallets (48x40),4823.7,Converted to PO,PO-2026-2177,true
+REQ-2026-1178,2026-10-28,2026-11-02,Plant Maintenance,J. Thompson,Machinery,High-Torque CNC Spindle Assembly,10371.63,Converted to PO,PO-2026-2178,true
+REQ-2026-1179,2026-11-06,2026-11-08,Warehouse & Dispatch,A. Deshmukh,Machinery,Proportional Hydraulic Press Valve,12700.91,Converted to PO,PO-2026-2179,true
+REQ-2026-1180,2026-11-10,2026-11-14,Quality Assurance,S. Nakamura,Machinery,Optical Line Proximity Sensor Array,5087.96,Approved,PO-2026-2180,true
+REQ-2026-1181,2026-11-11,2026-11-12,Operations Admin,T. Okafor,Maintenance,ISO VG 46 Hydraulic Oil (55 gal Drum),1732.04,Converted to PO,PO-2026-2181,true
+REQ-2026-1182,2026-11-08,2026-11-13,Production Line A,R. Kowalski,Maintenance,Deep Groove Precision Bearing Kit,3767.34,Converted to PO,PO-2026-2182,true
+REQ-2026-1183,2026-11-06,2026-11-13,Production Line B,M. Patel,Maintenance,Auto-Darkening Welding Helmets & Gloves Set,3318.48,Converted to PO,PO-2026-2183,true
+REQ-2026-1184,2026-11-12,2026-11-18,Assembly & Finishing,L. Ramirez,Transportation,Midwest Regional LTL Pallet Freight,7503.3,Converted to PO,PO-2026-2184,true
+REQ-2026-1185,2026-11-20,2026-11-23,Plant Maintenance,J. Thompson,Transportation,40ft Container Port Drayage Service,2202.33,Converted to PO,PO-2026-2185,true
+REQ-2026-1186,2026-11-17,2026-11-24,Warehouse & Dispatch,A. Deshmukh,Office Supplies,Thermal Shipping Labels (Case of 10k),2303.7,Approved,PO-2026-2186,true
+REQ-2026-OPEN-1,2026-11-22,,Production Line B,M. Patel,Raw Materials,Grade 8.8 Hex Flange Bolt Kit (1000-pk),2420,Pending Approval,,true
+REQ-2026-OPEN-2,2026-11-19,,Assembly & Finishing,L. Ramirez,Packaging,Heat-Treated Hardwood Pallets (48x40),3168,Pending Approval,,true
+REQ-2026-OPEN-3,2026-11-19,2026-11-21,Plant Maintenance,J. Thompson,Machinery,Optical Line Proximity Sensor Array,3036,Approved,,true
+REQ-2026-OPEN-4,2026-11-21,2026-11-23,Warehouse & Dispatch,A. Deshmukh,Maintenance,Auto-Darkening Welding Helmets & Gloves Set,1815,Approved,,true
+REQ-2026-OPEN-5,2026-11-24,2026-11-26,Quality Assurance,S. Nakamura,Office Supplies,Thermal Shipping Labels (Case of 10k),1078,Approved,,true
+REQ-2026-OPEN-6,2026-11-19,2026-11-21,Operations Admin,T. Okafor,Raw Materials,6061-T6 Aluminum Plate (10mm),5912.5,Approved,,true

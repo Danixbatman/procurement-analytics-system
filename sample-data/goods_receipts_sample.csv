@@ -1,0 +1,163 @@
+receiptId,poNumber,supplierId,receiptDate,quantityReceived,quantityAccepted,quantityRejected,inspectionStatus,qualityNotes,isSyntheticDemo
+GRN-5001,PO-2025-2001,SUP-001,2025-12-02,84,84,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5002,PO-2025-2002,SUP-004,2025-12-18,80,80,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5003,PO-2025-2003,SUP-001,2025-12-02,31,30,1,Partial Pass,1 unit(s) failed incoming QA tolerance inspection.,true
+GRN-5004,PO-2025-2004,SUP-004,2025-12-14,85,85,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5005,PO-2025-2005,SUP-006,2025-12-11,2937,2937,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5006,PO-2025-2006,SUP-007,2025-12-15,244,244,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5007,PO-2025-2007,SUP-009,2025-12-17,205,205,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5008,PO-2025-2009,SUP-011,2025-12-26,10,10,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5009,PO-2025-2010,SUP-013,2025-12-24,16,16,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5010,PO-2025-2011,SUP-015,2025-12-20,6,6,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5011,PO-2025-2012,SUP-016,2025-12-29,48,48,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5012,PO-2025-2013,SUP-014,2025-12-26,40,40,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5013,PO-2025-2014,SUP-018,2025-12-24,9,9,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5014,PO-2025-2015,SUP-021,2025-12-27,2,2,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5015,PO-2025-2016,SUP-022,2025-12-27,23,23,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5016,PO-2025-2017,SUP-023,2025-12-30,6,6,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5017,PO-2025-2018,SUP-004,2026-01-17,85,74,11,Partial Pass,11 unit(s) failed incoming QA tolerance inspection.,true
+GRN-5018,PO-2026-2019,SUP-004,2026-01-23,88,88,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5019,PO-2026-2020,SUP-001,2026-01-11,42,42,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5020,PO-2026-2021,SUP-004,2026-01-25,55,49,6,Partial Pass,6 unit(s) failed incoming QA tolerance inspection.,true
+GRN-5021,PO-2026-2022,SUP-006,2026-01-14,2696,2696,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5022,PO-2026-2023,SUP-008,2026-02-01,94,94,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5023,PO-2026-2024,SUP-009,2026-01-20,297,297,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5024,PO-2026-2025,SUP-010,2026-01-30,1,1,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5025,PO-2026-2026,SUP-012,2026-02-15,9,9,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5026,PO-2026-2027,SUP-010,2026-01-24,5,5,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5027,PO-2026-2028,SUP-015,2026-01-31,13,13,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5028,PO-2026-2029,SUP-016,2026-02-02,130,130,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5029,PO-2026-2030,SUP-017,2026-02-08,32,32,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5030,PO-2026-2031,SUP-018,2026-01-28,8,8,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5031,PO-2026-2032,SUP-020,2026-02-20,6,5,1,Partial Pass,1 unit(s) failed incoming QA tolerance inspection.,true
+GRN-5032,PO-2026-2033,SUP-022,2026-01-31,30,29,1,Partial Pass,1 unit(s) failed incoming QA tolerance inspection.,true
+GRN-5033,PO-2026-2034,SUP-023,2026-02-04,7,7,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5034,PO-2026-2035,SUP-004,2026-02-21,89,89,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5035,PO-2026-2037,SUP-003,2026-02-16,36,36,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5036,PO-2026-2038,SUP-004,2026-02-24,93,93,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5037,PO-2026-2039,SUP-008,2026-02-25,2619,2619,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5038,PO-2026-2040,SUP-007,2026-02-21,179,179,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5039,PO-2026-2041,SUP-009,2026-03-01,223,210,13,Partial Pass,13 unit(s) failed incoming QA tolerance inspection.,true
+GRN-5040,PO-2026-2042,SUP-012,2026-03-02,2,2,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5041,PO-2026-2043,SUP-011,2026-02-26,4,4,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5042,PO-2026-2044,SUP-013,2026-02-25,11,11,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5043,PO-2026-2045,SUP-015,2026-02-25,14,14,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5044,PO-2026-2046,SUP-016,2026-03-02,68,68,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5045,PO-2026-2047,SUP-017,2026-02-26,39,39,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5046,PO-2026-2048,SUP-018,2026-02-27,15,15,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5047,PO-2026-2049,SUP-021,2026-03-02,2,2,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5048,PO-2026-2050,SUP-022,2026-03-07,28,27,1,Partial Pass,1 unit(s) failed incoming QA tolerance inspection.,true
+GRN-5049,PO-2026-2051,SUP-023,2026-03-11,8,8,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5050,PO-2026-2052,SUP-001,2026-03-09,86,85,1,Partial Pass,1 unit(s) failed incoming QA tolerance inspection.,true
+GRN-5051,PO-2026-2053,SUP-002,2026-03-29,54,54,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5052,PO-2026-2054,SUP-003,2026-03-24,43,43,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5053,PO-2026-2055,SUP-004,2026-03-27,64,57,7,Partial Pass,7 unit(s) failed incoming QA tolerance inspection.,true
+GRN-5054,PO-2026-2056,SUP-008,2026-03-24,2645,2645,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5055,PO-2026-2057,SUP-008,2026-03-24,173,150,23,Partial Pass,23 unit(s) failed incoming QA tolerance inspection.,true
+GRN-5056,PO-2026-2059,SUP-010,2026-03-28,3,3,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5057,PO-2026-2060,SUP-012,2026-04-04,5,4,1,Partial Pass,1 unit(s) failed incoming QA tolerance inspection.,true
+GRN-5058,PO-2026-2061,SUP-010,2026-04-01,8,8,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5059,PO-2026-2062,SUP-014,2026-03-26,5,5,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5060,PO-2026-2063,SUP-014,2026-04-03,150,150,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5061,PO-2026-2064,SUP-017,2026-04-07,28,28,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5062,PO-2026-2065,SUP-020,2026-04-23,9,8,1,Partial Pass,1 unit(s) failed incoming QA tolerance inspection.,true
+GRN-5063,PO-2026-2066,SUP-019,2026-04-07,5,5,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5064,PO-2026-2067,SUP-023,2026-04-22,28,28,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5065,PO-2026-2068,SUP-023,2026-04-09,10,10,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5066,PO-2026-2069,SUP-001,2026-04-12,66,66,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5067,PO-2026-2070,SUP-004,2026-04-20,84,84,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5068,PO-2026-2072,SUP-004,2026-04-26,35,31,4,Partial Pass,4 unit(s) failed incoming QA tolerance inspection.,true
+GRN-5069,PO-2026-2073,SUP-006,2026-04-19,1311,1311,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5070,PO-2026-2074,SUP-007,2026-04-23,145,145,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5071,PO-2026-2075,SUP-006,2026-04-24,250,245,5,Partial Pass,5 unit(s) failed incoming QA tolerance inspection.,true
+GRN-5072,PO-2026-2076,SUP-010,2026-05-04,1,1,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5073,PO-2026-2077,SUP-011,2026-05-03,10,10,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5074,PO-2026-2078,SUP-013,2026-05-06,8,8,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5075,PO-2026-2079,SUP-015,2026-05-03,4,4,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5076,PO-2026-2080,SUP-016,2026-05-17,135,135,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5077,PO-2026-2081,SUP-017,2026-05-13,11,11,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5078,PO-2026-2082,SUP-018,2026-05-10,10,10,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5079,PO-2026-2083,SUP-021,2026-05-10,8,8,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5080,PO-2026-2084,SUP-022,2026-05-11,24,24,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5081,PO-2026-2086,SUP-004,2026-06-06,78,68,10,Partial Pass,10 unit(s) failed incoming QA tolerance inspection.,true
+GRN-5082,PO-2026-2087,SUP-004,2026-05-30,33,33,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5083,PO-2026-2088,SUP-001,2026-05-27,60,60,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5084,PO-2026-2089,SUP-005,2026-05-25,42,42,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5085,PO-2026-2090,SUP-008,2026-05-31,1148,1148,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5086,PO-2026-2091,SUP-008,2026-06-02,233,233,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5087,PO-2026-2092,SUP-006,2026-05-30,302,302,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5088,PO-2026-2093,SUP-010,2026-06-02,4,4,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5089,PO-2026-2094,SUP-012,2026-06-25,3,3,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5090,PO-2026-2095,SUP-010,2026-06-09,5,5,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5091,PO-2026-2096,SUP-015,2026-06-03,4,4,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5092,PO-2026-2097,SUP-014,2026-06-05,61,61,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5093,PO-2026-2098,SUP-017,2026-06-14,15,15,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5094,PO-2026-2099,SUP-020,2026-06-16,9,9,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5095,PO-2026-2100,SUP-020,2026-06-15,4,3,1,Partial Pass,1 unit(s) failed incoming QA tolerance inspection.,true
+GRN-5096,PO-2026-2101,SUP-022,2026-06-13,17,17,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5097,PO-2026-2102,SUP-023,2026-06-22,10,9,1,Partial Pass,1 unit(s) failed incoming QA tolerance inspection.,true
+GRN-5098,PO-2026-2103,SUP-001,2026-06-20,69,69,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5099,PO-2026-2104,SUP-002,2026-06-29,70,70,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5100,PO-2026-2105,SUP-003,2026-06-27,48,48,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5101,PO-2026-2106,SUP-005,2026-06-25,59,59,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5102,PO-2026-2107,SUP-006,2026-06-27,3117,3117,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5103,PO-2026-2109,SUP-006,2026-06-30,254,254,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5104,PO-2026-2110,SUP-010,2026-07-12,1,1,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5105,PO-2026-2111,SUP-011,2026-07-17,4,4,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5106,PO-2026-2112,SUP-013,2026-07-11,6,6,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5107,PO-2026-2113,SUP-015,2026-07-10,6,6,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5108,PO-2026-2114,SUP-016,2026-07-18,140,140,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5109,PO-2026-2115,SUP-017,2026-07-22,45,45,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5110,PO-2026-2116,SUP-020,2026-07-29,12,12,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5111,PO-2026-2117,SUP-019,2026-07-18,5,5,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5112,PO-2026-2118,SUP-022,2026-07-18,29,29,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5113,PO-2026-2119,SUP-023,2026-07-20,9,9,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5114,PO-2026-2120,SUP-001,2026-07-19,41,41,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5115,PO-2026-2121,SUP-004,2026-08-13,66,66,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5116,PO-2026-2122,SUP-001,2026-07-27,52,52,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5117,PO-2026-2124,SUP-006,2026-07-28,1665,1619,46,Partial Pass,46 unit(s) failed incoming QA tolerance inspection.,true
+GRN-5118,PO-2026-2125,SUP-007,2026-08-03,237,237,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5119,PO-2026-2126,SUP-009,2026-08-02,287,287,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5120,PO-2026-2127,SUP-012,2026-08-31,3,3,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5121,PO-2026-2128,SUP-011,2026-08-13,9,9,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5122,PO-2026-2129,SUP-013,2026-08-09,5,5,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5123,PO-2026-2130,SUP-014,2026-08-08,8,8,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5124,PO-2026-2131,SUP-014,2026-08-11,51,49,2,Partial Pass,2 unit(s) failed incoming QA tolerance inspection.,true
+GRN-5125,PO-2026-2132,SUP-017,2026-08-13,20,20,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5126,PO-2026-2133,SUP-020,2026-08-29,7,6,1,Partial Pass,1 unit(s) failed incoming QA tolerance inspection.,true
+GRN-5127,PO-2026-2134,SUP-021,2026-08-23,4,4,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5128,PO-2026-2136,SUP-023,2026-08-20,9,9,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5129,PO-2026-2137,SUP-001,2026-08-30,118,118,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5130,PO-2026-2138,SUP-002,2026-09-01,61,61,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5131,PO-2026-2140,SUP-004,2026-09-16,28,28,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5132,PO-2026-2141,SUP-008,2026-09-13,1528,1344,184,Partial Pass,184 unit(s) failed incoming QA tolerance inspection.,true
+GRN-5133,PO-2026-2142,SUP-007,2026-09-07,229,229,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5134,PO-2026-2143,SUP-006,2026-09-03,301,301,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5135,PO-2026-2144,SUP-012,2026-09-18,3,3,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5136,PO-2026-2145,SUP-012,2026-09-20,10,10,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5137,PO-2026-2146,SUP-013,2026-09-19,11,11,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5138,PO-2026-2147,SUP-014,2026-09-12,8,8,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5139,PO-2026-2148,SUP-014,2026-09-17,141,141,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5140,PO-2026-2149,SUP-017,2026-09-16,31,30,1,Partial Pass,1 unit(s) failed incoming QA tolerance inspection.,true
+GRN-5141,PO-2026-2151,SUP-019,2026-10-03,2,2,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5142,PO-2026-2152,SUP-022,2026-09-25,23,23,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5143,PO-2026-2154,SUP-001,2026-09-28,126,125,1,Partial Pass,1 unit(s) failed incoming QA tolerance inspection.,true
+GRN-5144,PO-2026-2155,SUP-002,2026-09-30,45,45,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5145,PO-2026-2156,SUP-001,2026-10-02,20,20,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5146,PO-2026-2157,SUP-005,2026-10-03,99,99,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5147,PO-2026-2158,SUP-008,2026-10-14,834,834,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5148,PO-2026-2159,SUP-007,2026-10-06,152,152,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5149,PO-2026-2160,SUP-006,2026-10-07,144,140,4,Partial Pass,4 unit(s) failed incoming QA tolerance inspection.,true
+GRN-5150,PO-2026-2161,SUP-010,2026-10-19,2,2,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5151,PO-2026-2162,SUP-012,2026-10-28,8,8,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5152,PO-2026-2165,SUP-016,2026-10-20,26,26,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5153,PO-2026-2166,SUP-014,2026-10-18,9,9,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5154,PO-2026-2167,SUP-020,2026-10-28,6,6,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5155,PO-2026-2172,SUP-004,2026-11-07,40,40,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5156,PO-2026-2173,SUP-001,2026-11-09,53,53,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5157,PO-2026-2177,SUP-009,2026-11-11,100,100,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5158,PO-2026-2178,SUP-010,2026-11-14,1,1,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5159,PO-2026-2179,SUP-011,2026-11-18,10,10,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5160,PO-2026-2183,SUP-014,2026-11-19,10,10,0,Passed,Passed incoming QA dimensional & spec verification.,true
+GRN-5161,PO-2026-2184,SUP-020,2026-11-25,9,8,1,Partial Pass,1 unit(s) failed incoming QA tolerance inspection.,true
+GRN-5162,PO-2026-2185,SUP-020,2026-11-25,2,2,0,Passed,Passed incoming QA dimensional & spec verification.,true
